@@ -1,0 +1,607 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+body{
+    background-color: #F9FAFB;
+    direction: rtl;
+  text-align: right;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+ul{
+    list-style: none;
+}
+img{
+    width: 100%;
+display: block;
+}
+/* side-bar */
+#side-bar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100vh;
+    padding: 20px 30px;
+    background-color: #fff;
+     overflow-y: auto;
+     z-index: 1000;
+     
+
+}
+#side-bar .logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    
+}
+#side-bar .box{
+    display: flex;
+    height: 50px;
+    gap: 20px;
+}
+.logo .box{
+    width: 50px;
+    height: 50px;
+    background-color: #3A41E5;
+    border-radius: 5px;
+}
+.logo-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.logo-text h2{
+font-size: 36px;
+font-weight: 700;
+}
+.logo-text p{
+    font-size: 14px;
+    font-weight: 600;
+    
+}
+.nav-links{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    
+   
+}
+.nav-links li{
+    width: 100%;
+   margin: 5px 0;
+}
+.nav-links li a{
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 10px;
+     width: 100%;
+     display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.nav-links li a:hover{
+background-color: #F9FAFB;
+}
+.nav-links li a.active{
+    background-color: #EFF6FF;
+    color: #3A41E5;
+}
+
+.quick-actions{
+    margin-top: 5px;
+    padding: 20px;
+   
+}
+/* main */
+#main {
+  margin-right: 260px;
+  width: calc(100% -260px) ;
+  
+}
+/* nav-bar */
+#nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px ;
+  padding: 15px ;
+    background-color: #FBFCFE;
+    border-radius: 15px;
+}
+#nav-bar .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-text{
+    display: flex;
+    
+}
+.logo .online button{
+    padding: 5px 10px ;
+    background-color: #F0FDF4;
+    color: #22C55E;
+    border: none;
+    font-weight: 500;
+
+    
+}
+.logo .online button .dott{
+    width: 10px;
+    height: 10px;
+    background-color: #22C55E;
+    border-radius: 50%;
+    display: inline-block;
+    margin-left: 5px;
+}
+.nav-user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav-user .search{
+padding: 3px;
+background-color:transparent ;
+border: 2px solid #E5E7EB;
+border-radius: 5px;
+}
+.nav-user .notication{
+padding: 3px;
+background-color:transparent ;
+border: 2px solid #E5E7EB;
+border-radius: 5px;
+position: relative;
+}
+.nav-user .notication span{
+    position: absolute;
+    top: -10px;
+    right: -5px;
+    background-color: #EF4444;
+    color: #fff;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+
+}
+
+.avatar{
+display: flex;
+width: 170px;
+justify-content: space-between;
+padding: 8px 16px ;
+align-items: center;
+border: 2px solid #E5E7EB;
+background-color:#fff ;
+border-radius: 5px;
+}
+.avatar-text{
+    font-weight: 600;
+}
+.avatar img{
+    width: 50px;
+}
+
+/* frist-info */
+
+.container {
+      display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-auto-columns: 1fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "expenses income current-balance"
+    "recent-transactions recent-transactions modern-activities"
+    "recent-transactions recent-transactions modern-activities"
+    "recent-transactions recent-transactions monthly-bills"
+    "recent-transactions recent-transactions monthly-bills"
+    ;
+    margin: 30px;
+      gap: 10px;
+  
+}
+.container > div{
+    background-color: #fff;
+    border: 2px solid #E5E7EB;
+     padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.container > div p{
+    font-weight: 600;
+    
+}
+.container > div p.green{
+color: #22C55E;
+}
+.container > div p.red{
+color: #EF4444;
+}
+.container > div h4{
+color: #6a7282;
+font-weight: 600;
+}
+.container > div h2{
+font-size: 36px;
+font-weight: 700;
+line-height: 40px;
+}
+
+.current-balance {
+     grid-area: current-balance;
+
+ }
+
+.income { grid-area: income; }
+
+.expenses { grid-area: expenses; }
+
+.modern-activities {
+     grid-area: modern-activities;
+
+     }
+     .modern-activities p{
+        font-size: 18px;
+        font-weight: 600;
+     }
+     .modern-activities .box{
+    background-color: #EFF6FF;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    
+     }
+     .modern-activities .box1{
+background-color: #EFF6FF;
+border-left: 3px solid #155dfc;
+     }
+        .modern-activities .box2{
+background-color: #EFF6FF;
+border-left: 3px solid #22C55E;
+     }
+     .box p{
+        font-weight: 700;
+     }
+      .box span{
+        font-weight: 500;
+        font-size: 12px;
+        color: #155dfc;
+     }
+       .box2 span{
+        font-weight: 500;
+        font-size: 12px;
+        color: #22C55E;
+     }
+       .box h5{
+        font-size: 12px;
+        color: #4a5565;
+        font-weight: 600;
+       }
+       .box h6{
+        color: #6a7282;
+        margin-top: 10px;
+       }
+
+     .modern-activities .heading{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+     }
+     .modern-activities a{
+        margin-top: 15px;
+        text-align: center;
+        font-size: 14px;
+        font-weight: 500;
+        color: #155dfc;
+     }
+
+.monthly-bills { grid-area: monthly-bills; }
+ .monthly-bills .heading{
+     display: flex;
+        justify-content: space-between;
+        align-items: center;
+ }
+ .monthly-bills .heading p{
+    font-size: 18px;
+    font-weight: 600;
+ }
+  .monthly-bills .heading span{
+    font-size: 14px;
+    font-weight: 500;
+ }
+ .monthly-bills .center{
+    text-align: center;
+ }
+  .monthly-bills .center h4{
+    font-size: 30px;
+    font-weight: 700;
+    color: #101828;
+ }
+  .monthly-bills .center p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #6a7282;
+ }
+ .monthly-bills .cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+ }
+ .monthly-bills .card{
+    width: 45%;
+    text-align: center;
+    background-color: #F9FAFB;
+    border-radius: 10px;
+    padding: 10px 20px;
+ }
+  .monthly-bills .card .logo{
+ width: 40px;
+ margin: auto;
+ height: 30px;
+ background-color: #6b957a;
+ border-radius: 5px;
+  }
+  .monthly-bills .card p{
+    color: #6a7282;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .monthly-bills .card h5{
+    font-size: 16px;
+    font-weight: 500;
+  }
+  .monthly-bills .card h6{
+    font-size: 12px;
+    color: #fb2c36;
+  }
+.recent-transactions { grid-area: recent-transactions; }
+
+.recent-transactions .heading{
+    display: flex;
+    justify-content: space-between;
+}
+.recent-transactions table{
+    margin-top: 15px;
+     width: 100%;
+  border-collapse: collapse;
+    
+}
+ thead tr {
+    border-bottom: 2px solid #ccc; 
+  padding: 12px;
+  text-align: right;
+ 
+}
+ thead th{
+    font-size: 14px;
+    font-weight: 600;
+    color: #364153;
+ }
+tbody td {
+    padding: 2px;
+  vertical-align: middle;
+ }
+td.bg {
+    background-color: #DBFCE7;
+    text-align: center;
+  display: inline-block;
+  border-radius: 8px;
+   padding: 6px 12px;
+   margin-top: 2px;
+
+}
+td .naming{
+    display: flex;
+  flex-direction: column;
+
+}
+td .naming p{
+    font-size: 14px;
+    font-weight: 500;
+
+}
+td .naming span{
+    color: #6a7282;
+    font-size: 12px;
+     font-weight: 600;
+}
+
+.container2 {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-auto-columns: 1fr;
+  gap: 10px 10px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    " budget incom-vs-expenses  payment-methods"
+    " budget incom-vs-expenses  payment-methods"
+    " budget about-summsry  payment-methods"
+    " budget about-summsry  payment-methods"
+    " budget about-summsry  payment-methods"
+    " budget . . ";
+    margin: 30px;
+   
+}
+
+.budget { grid-area: budget; }
+
+.incom-vs-expenses { grid-area: incom-vs-expenses; }
+
+.about-summsry { grid-area: about-summsry; }
+
+.payment-methods { grid-area: payment-methods; }
+
+
+
+
+.container2 > div{
+    background-color: #fff;
+    border: 2px solid #E5E7EB;
+     padding: 20px;
+      border-radius: 10px;
+     
+    }
+.heading{
+    display: flex;
+    justify-content: space-between;
+}
+.budget .heading p{
+    font-size: 18px;
+    font-weight: 600;
+}
+.budget .heading span{
+    font-size: 14px;
+    font-weight: 500;
+}
+.Box{
+    background-color: #EFF5FF;
+    border-radius: 10px;
+    padding: 10px;
+}
+.total{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+.total p{
+    font-size: 14px;
+    font-weight: 500;
+}
+.total h2{
+    font-size: 24px;
+    font-weight: 700;
+}
+.residual{
+     display: flex;
+    align-items: end;
+    flex-direction: column;
+}
+.residual h2{
+    font-size: 18px;
+    font-weight: 600;
+}
+.residual h2.green{
+   color: #22C55E;
+}
+
+.Box .used{
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    
+}
+.liens{
+    margin-top: 5px;
+}
+.liens .all{
+width: 100%;
+height: 8px;
+border-radius: 5px;
+background-color: #E5E7EB;
+}
+.liens .percentage{
+width: 82.5%;
+height: 8px;
+border-radius: 5px;
+background-color: #5769FF;
+}
+.box{
+    border: 1px solid #ccc;
+    background-color: #FCFCFD;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    transition: all 0.5s ;
+}
+.box:hover{
+    box-shadow: 3px 3px #ccc;
+    
+}
+.box .liens .percentage{
+    width: 60.5%;
+height: 8px;
+border-radius: 5px;
+background-color: #FF6900;
+}
+.incom-vs-expenses .heading p{
+    font-size: 18px;
+    font-weight: 600;
+}
+.incom-vs-expenses .center{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+.incom-vs-expenses .center .green{
+    width: 15px ;
+    height: 15px;
+    background-color: #22C55E;
+}
+.incom-vs-expenses .center .red{
+    width: 15px ;
+    height: 15px;
+    background-color: #fb2c36;
+}
+.incom-vs-expenses .graph{
+    display: flex;
+     gap: 20px;
+     text-align: center;
+     margin-top: 10px;
+   
+}
+.incom-vs-expenses .graph .green{
+    height: 150px;
+    width: 20px;
+    background-color: #22C55E;
+}
+.incom-vs-expenses .graph .red {
+    height: 50px;
+    width: 20px;
+    background-color: #fb2c36;
+}
+.incom-vs-expenses .graph .colors{
+    display: flex;
+    gap: 5px;
+    align-items: end;
+}
+
+.about-summsry .heading p{
+    font-size: 18px;
+    font-weight: 600;
+
+}
+.about-summsry .box{
+    background-color: #F9FAFB;
+    display: flex;
+    justify-content: space-between;
+}
+.payment-methods .heading p{
+    font-size: 18px;
+    font-weight: 600;
+}
+.payment-methods .bank-card{
+    background-color: #372AAC;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    color: #fff;
+}
+
