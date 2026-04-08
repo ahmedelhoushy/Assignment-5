@@ -1,0 +1,92 @@
+@media (max-width: 1024px) {
+#side-bar{
+    display: none;
+}
+#main {
+  margin-right: 0px;
+  width: 100% ;
+  
+}
+.container {
+ display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+
+    grid-template-areas:
+      "current-balance income expenses"
+      "modern-activities monthly-bills monthly-bills"
+      "recent-transactions recent-transactions recent-transactions";
+}
+ .container2 {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "about-summsry incom-vs-expenses"
+      "budget payment-methods";
+  }
+  .box.none{
+    display: none;
+  }
+  .payment-methods .card .bank-card{
+    width: 100%;
+  }
+}
+@media (max-width: 768px){
+    .logo-text h2 {
+    font-size: 25px;
+    font-weight: 600;
+    }
+.container > div h2 {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 30px;
+}
+.monthly-bills .center h4{
+    font-size: 20px;
+}
+.total h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+}
+@media (max-width:425px){
+     #nav-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .nav-user {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .nav-user .none {
+    display: none;
+  }
+  .avatar{
+    width: 90px;
+  }
+  .avatar img{
+    width: 60px;
+    margin: auto;
+}
+.container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "current-balance"
+      "income"
+      "expenses"
+      "modern-activities"
+      "monthly-bills"
+      "recent-transactions";
+  }
+ .container2 {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "budget"
+      "incom-vs-expenses"
+      "about-summsry"
+      "payment-methods";
+  }
+   th.none,
+  td.none {
+    display: none;
+  }
+}
